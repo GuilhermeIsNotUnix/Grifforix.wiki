@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="/assets/grifforix.png" width=40% heigth=40% alt="The grifforix, Marcos Paulo Soares">
+  <img src="https://github.com/GuilhermeIsNotUnix/Grifforix/blob/main/assets/grifforix.png" width=40% heigth=40% alt="The grifforix, Marcos Paulo Soares">
 </p>
 
 <p align="center">The grifforix, Marcos Paulo Soares</p>
