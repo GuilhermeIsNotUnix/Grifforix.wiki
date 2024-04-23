@@ -6,10 +6,10 @@
 
 <br>
 
-1. [O que é *grifforix*?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki/Home-pt-BR#o-que-é-grifforix)  
-1.1. [História do *grifforix*?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki/Home-pt-BR#historia-do-grifforix)
-2. [Para que serve *grifforix*?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki/Home-pt-BR#para-que-serve-grifforix)
-3. [Qual problema o *grifforix* resolve?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki/Home-pt-BR#qual-problema-o-grifforix-resolve)
+1. [O que é *grifforix*?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki/Home-pt%E2%80%90BR#o-que-%C3%A9-grifforix)  
+1.1. [História do *grifforix*?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki/Home-pt%E2%80%90BR#hist%C3%B3ria-do-grifforix)
+2. [Para que serve *grifforix*?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki/Home-pt%E2%80%90BR#para-que-serve-grifforix)
+3. [Qual problema o *grifforix* resolve?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki/Home-pt%E2%80%90BR#qual-problema-o-grifforix-resolve)
 
 # O que é *grifforix*?
 
