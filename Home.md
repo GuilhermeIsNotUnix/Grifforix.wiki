@@ -6,6 +6,11 @@
 
 <br>
 
+1. [What is *grifforix*?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki#what-is-grifforix)
+1.1. [History of *grifforix*?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki#history-of-grifforix)
+2. [What is *grifforix* for?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki#what-is-grifforix-for)
+3. [What problem does *grifforix* solve?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki#what-problem-does-grifforix-solve)
+
 # What is *grifforix*?
 
 *grifforix* (with lower 'g') is currently an __experimental__ algorithm to generate secure random passwords using CSPRNG methods. It uses the Java's *java.security.SecureRandom* class. There's plans to make it also a secure authenticator software in the future.
