@@ -6,15 +6,15 @@
 
 <br>
 
-# O que é *griforix*?
+# O que é *grifforix*?
 
 *grifforix* (com 'g' minúsculo) é atualmente um algoritmo __experimental__ para gerar senhas aleatórias seguras usando métodos *CSPRNG*. Ele usa a classe *java.security.SecureRandom* do Java. Há planos para torná-lo também um software autenticador seguro no futuro.
 
-### História de *griforix*
+### História de *grifforix*
 
 O *grifforix* nasceu de uma ideia iniciada em 2023 de que a maioria das pessoas não utiliza senhas seguras e, além disso, da premissa de que não existem muitos softwares autenticadores gratuitos por aí, o *grifforix* surgiu como uma ideia de projeto para geração de senhas seguras e pretende também se tornar um autenticador seguro no futuro, tornando-se assim um gerenciador de senhas completo. Muito trabalho de pensamento foi feito e também muito estudo das técnicas de algoritmos RNGs. E atualmente, *grifforix* está na fase de um gerador de senhas seguras funcional-experimental com métodos *CSPRNG* (Gerador de números pseudo-aleatório criptograficamente seguros).
 
-# Para que serve *griforix*?
+# Para que serve *grifforix*?
 
 *grifforix* foi construído para fazer, em resumo, o seguinte:
 * Gerar uma senha aleatória que seja segura e tenha uma boa combinação de todos os tipos de caracteres (letras minúsculas, letras maiúsculas, números e símbolos).
