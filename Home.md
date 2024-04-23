@@ -6,7 +6,7 @@
 
 <br>
 
-1. [What is *grifforix*?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki#what-is-grifforix)
+1. [What is *grifforix*?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki#what-is-grifforix)  
 1.1. [History of *grifforix*?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki#history-of-grifforix)
 2. [What is *grifforix* for?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki#what-is-grifforix-for)
 3. [What problem does *grifforix* solve?](https://github.com/GuilhermeIsNotUnix/Grifforix/wiki#what-problem-does-grifforix-solve)
